@@ -10,6 +10,15 @@
 - group
 - pipeline_id
 
+### Workflow
+
+- **WAITING** - Request placed on queue (or other kombu message bus/transport) but not yet consumed.
+- **PENDING** - Worker accepted request and is pending to run using its executor (threads, processes, or other).
+- **FAILURE** - Worker failed after running request (due to task exception) or no worker moved/started executing (by placing the request into RUNNING state) with-in specified time span (this defaults to 60 seconds unless overridden).
+- **RUNNING** - Workers executor (using threads, processes…) has started to run requested task (once this state is transitioned to any request timeout no longer becomes applicable; since at this point it is unknown how long a task will run since it can not be determined if a task is just taking a long time or has failed).
+- **SUCCESS** - Worker finished running task without exception.
+
+
 ### Task Events
 - task-sent
 - task-received
