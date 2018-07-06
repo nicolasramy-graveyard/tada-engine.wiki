@@ -6,6 +6,8 @@
 - [ ] Travis-CI
 - [ ] Coveralls
 - [ ] Pypi
+- [ ] Benchmark?
+- [ ] Migrate from ZMQ to AsyncIO TCP?
 
 ## Done
 
