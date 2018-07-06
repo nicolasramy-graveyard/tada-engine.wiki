@@ -1,10 +1,15 @@
 # Architecture
 
 **client**: Hey server, this is an empty request (I'm available)
+
 **server**: I'll took a look in cache for available task and if I have one, I'll set it to **PENDING**
+
 **client**: OK, nice, I will try to execute your task, but wait, I may not have place in my pool
+
 **server**: OK you are **RUNNING** the task or **WAITING** it for place in your pool
+
 **client**: I have finished it's a **SUCCESS** or a **FAILURE**
+
 **server**: I update the status, next request please
 
 ## Task
